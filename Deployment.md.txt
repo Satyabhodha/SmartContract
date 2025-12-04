@@ -1,0 +1,32 @@
+# 🚀 Smart Contract Deployment Details
+
+## 📌 Contract: SimpleBank.sol
+
+---
+
+### 🧩 Network  
+**Sepolia Testnet (Chain ID: 11155111)**
+
+---
+
+### 📍 Contract Address  
+**0x04Fc3e2F4b58FaEB5F5396107Cf0F8D215b616De**
+
+---
+
+### 🔗 Block Explorer Links
+
+#### • **Sourcify (Verified Source Code)**  
+https://repo.sourcify.dev/11155111/0x04Fc3e2F4b58FaEB5F5396107Cf0F8D215b616De/
+
+#### • **Routescan Verification**  
+https://testnet.routescan.io/address/0x04Fc3e2F4b58FaEB5F5396107Cf0F8D215b616De/contract/11155111/code
+
+#### • **Blockscout Verification**  
+https://eth-sepolia.blockscout.com/address/0x04Fc3e2F4b58FaEB5F5396107Cf0F8D215b616De?tab=contract
+
+---
+
+### 🧾 Deployment Transaction  
+From Remix terminal output:
+
